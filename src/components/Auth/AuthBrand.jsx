@@ -8,7 +8,7 @@ export default function AuthBrand({ size = "large" }) {
                     <Cpu className="w-6 h-6 text-sakura-strong dark:text-sakura-pink" />
                 </div>
                 <h1 className="text-2xl font-bold text-neutral-900 dark:text-neutral-50 dark:drop-shadow-[0_0_10px_rgba(249,168,212,0.35)]">
-                    LUMUS
+                    CODELAB
                 </h1>
             </div>
         );
@@ -21,7 +21,7 @@ export default function AuthBrand({ size = "large" }) {
                 <Cpu className="w-10 h-10 text-sakura-strong dark:text-sakura-pink" />
             </div>
             <h1 className="text-4xl font-bold text-neutral-900 dark:text-neutral-50 dark:drop-shadow-[0_0_14px_rgba(249,168,212,0.35)] tracking-tight">
-                LUMUS
+                CODELAB
             </h1>
             <p className="text-neutral-500 dark:text-sakura-blush-muted mt-2 text-sm tracking-wide uppercase font-medium">
                 AI Code Review Assistant

@@ -5,7 +5,7 @@ const ThemeContext = createContext();
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(() => {
     // Check localStorage first
-    const stored = localStorage.getItem('lumus-theme');
+    const stored = localStorage.getItem('codelab-theme');
     if (stored) return stored;
     // Fall back to system preference
     if (window.matchMedia('(prefers-color-scheme: dark)').matches) return 'dark';
@@ -19,7 +19,7 @@ export function ThemeProvider({ children }) {
     } else {
       root.classList.remove('dark');
     }
-    localStorage.setItem('lumus-theme', theme);
+    localStorage.setItem('codelab-theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {

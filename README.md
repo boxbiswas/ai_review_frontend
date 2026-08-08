@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚛️ LUMUS — Frontend
+# ⚛️ CODELAB — Frontend
 
 ### *React 19 + Vite + TailwindCSS client application*
 
@@ -9,7 +9,7 @@
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 
-> Part of the [LUMUS monorepo](../README.md). See the root README for full project overview, architecture diagrams, and API reference.
+> Part of the [CODELAB monorepo](../README.md). See the root README for full project overview, architecture diagrams, and API reference.
 
 </div>
 
@@ -32,7 +32,7 @@
 
 ## 🔍 Overview
 
-The LUMUS frontend is a **React 19 + Vite 8** SPA deployed on Vercel at [`ai-review-frontend-lovat.vercel.app`](https://ai-review-frontend-lovat.vercel.app). It communicates with the Express backend via Axios with credential support (httpOnly cookies for JWT auth).
+The CODELAB frontend is a **React 19 + Vite 8** SPA deployed on Vercel at [`ai-review-frontend-lovat.vercel.app`](https://ai-review-frontend-lovat.vercel.app). It communicates with the Express backend via Axios with credential support (httpOnly cookies for JWT auth).
 
 Key architectural decisions:
 - **Redux Toolkit** for global auth and dashboard state, persisted across navigations
@@ -244,9 +244,9 @@ The Redux store is configured in `src/redux/store.js` and provided at the top of
 
 ## 🎨 Theming System
 
-LUMUS uses **TailwindCSS v4** with `darkMode: 'class'` (toggled on `<html>`). The `ThemeProvider` in `ThemeContext.jsx` initialises theme from:
+CODELAB uses **TailwindCSS v4** with `darkMode: 'class'` (toggled on `<html>`). The `ThemeProvider` in `ThemeContext.jsx` initialises theme from:
 
-1. `localStorage` key `lumus-theme` (if previously set)
+1. `localStorage` key `codelab-theme` (if previously set)
 2. `window.matchMedia('(prefers-color-scheme: dark)')` (on first visit)
 
 **Custom design tokens** (`tailwind.config.js`):

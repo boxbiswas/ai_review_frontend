@@ -47,7 +47,7 @@ export default function Layout({ children, title = 'Overview' }) {
           <div className="bg-pink-50 dark:bg-white/5 rounded-xl p-1.5 shadow-[0_2px_12px_rgba(236,72,153,0.08)] dark:shadow-[0_0_15px_rgba(244,114,182,0.15)] border border-pink-200/40 dark:border-sakura-pink/20">
             <Cpu className="w-6 h-6 text-sakura-strong dark:text-sakura-pink" />
           </div>
-          <h1 className="text-xl font-bold text-neutral-900 dark:text-neutral-50 dark:drop-shadow-[0_0_10px_rgba(249,168,212,0.35)]">LUMUS</h1>
+          <h1 className="text-xl font-bold text-neutral-900 dark:text-neutral-50 dark:drop-shadow-[0_0_10px_rgba(249,168,212,0.35)]">CODELAB</h1>
           <button className="ml-auto md:hidden text-neutral-400" onClick={() => setIsSidebarOpen(false)}>
             <X className="w-5 h-5" />
           </button>
